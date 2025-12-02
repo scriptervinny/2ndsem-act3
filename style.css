@@ -1,0 +1,15 @@
+.enda{
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    text-align: center;
+    border: 1;
+    border-style: dashed;
+    border-color: rgb(255, 0, 13);
+    border-radius: 10px;
+    background-color: aquamarine;
+    width: 150px;
+    margin: 0 0 0 0 ;
+
+}
